@@ -47,4 +47,4 @@ If you want a concrete “combined output” set, these columns are a strong sta
 * Warranty expiration date, Days remaining, Expiring soon tag, Action suggestion
 * Flags: Unknown code, Mismatch detected, Needs review
 
-**Net result:** users could upload the same serial list they already have, and they get back a spreadsheet that helps them make decisions, not just look up dates. This kind of enrichment is what turns WarrantyWatch into a “fleet truth layer” for mining operations._
+**Net result:** _users could upload the same serial list they already have, and they get back a spreadsheet that helps them make decisions, not just look up dates. This kind of enrichment is what turns WarrantyWatch into a “fleet truth layer” for mining operations._
