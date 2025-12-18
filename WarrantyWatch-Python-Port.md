@@ -136,8 +136,6 @@ In the Python port this is reimagined as a web UI, but the user flow is the same
 
 ### Python Port – High-Level Architecture
 
-> This is a general architectural plan for a Python/FastAPI implementation, not tied to any specific existing code.
-
 #### Proposed Tech Stack
 
 - **Language / Framework**
